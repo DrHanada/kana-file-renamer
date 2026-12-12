@@ -1,0 +1,2 @@
+# kana-file-renamer
+Windowsでファイル名の全角カタカナを半角カタカナへ一括変換するTkinterツール
